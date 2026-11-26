@@ -44,10 +44,8 @@ coverage/
 devtools_options.yaml
 **/devtools_options.yaml
 .fvm/
-
-# Workspace module: do not ignore pubspec_overrides.yaml
-!/pubspec_overrides.yaml
-!pubspec_overrides.yaml
+pubspec_overrides.yaml
+**/pubspec_overrides.yaml
 
 # Module / Plugin generated platform folders
 .android/
